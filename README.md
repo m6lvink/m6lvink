@@ -16,6 +16,7 @@ melvin@github:~$ ls ~/projects
 CivicFlow/          Hawaiian-NLP/        Anki-JLPT-Tracker/
 ReQueue/            Anki-Auto-Translate/ Lectures-to-Anki/
 Dead-On/            Focus-Pad/           AI-Resume-Scanner/
+Anki-Remote/
 
 melvin@github:~$ ls ~/past
 hveri-swe-intern/   scipe-ci-reo/   scipe-ci-sip/   county-of-hawaii-it/
